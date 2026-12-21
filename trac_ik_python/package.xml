@@ -1,0 +1,29 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>trac_ik_python</name>
+  <version>2.0.2</version>
+  <description>The trac_ik_python package contains a python wrapper using SWIG
+  for trac_ik_lib</description>
+  <author email="Sammy.Pfeiffer@student.uts.edu.au">Sam Pfeiffer</author>
+  <maintainer email="robotics@traclabs.com">TRACLabs Robotics</maintainer>
+  <license>BSD</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+  <buildtool_depend>ament_cmake_python</buildtool_depend>
+  <build_depend>swig</build_depend>
+  <build_depend>python3-dev</build_depend>
+
+  <depend>rclcpp</depend>
+  <depend>trac_ik_lib</depend>
+  <depend>kdl_parser</depend>
+  <depend>urdf</depend>
+  <depend>orocos_kdl</depend>
+
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>std_msgs</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>
