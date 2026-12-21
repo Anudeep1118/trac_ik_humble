@@ -17,7 +17,7 @@
   <depend>trac_ik_lib</depend>
   <depend>kdl_parser</depend>
   <depend>urdf</depend>
-  <depend>orocos_kdl</depend>
+  <depend>orocos_kdl_vendor</depend>
 
   <exec_depend>rclpy</exec_depend>
   <exec_depend>std_msgs</exec_depend>
